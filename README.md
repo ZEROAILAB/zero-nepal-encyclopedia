@@ -1,4 +1,19 @@
-# ZERO Nepal Encyclopedia
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>ZERO Nepal Encyclopedia</h1>
+  <p><strong>A curated, multilingual knowledge infrastructure for Nepal, grounded in sources and editorial review</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Knowledge%20Infrastructure-334155?style=for-the-badge" alt="Knowledge Infrastructure"/>
+    <img src="https://img.shields.io/badge/status-foundation%20phase-64748B?style=for-the-badge" alt="Foundation phase"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/zero-nepal-encyclopedia">Repository</a></p>
+
+</div>
+
+---
 
 **नेपाली नाम:** शून्य नेपाल विश्वकोश
 **Steward:** ZERO AI Lab
