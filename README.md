@@ -59,6 +59,8 @@ Divisions are navigational categories, not rigid silos. Articles may be cross-li
 
 ## Article lifecycle
 
+See [research and editorial workflow](docs/research-workflow.md) for evidence, review, provenance, and correction guidance. This workflow is proposed and does not imply an active editorial board.
+
 `proposed` → `draft` → `in_review` → `published` → `needs_update` → `archived`
 
 Only authorized human editors can publish. Published articles require accountable review and source records for factual claims.
